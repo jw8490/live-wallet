@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T21:17:39.821Z",
-  "marketDataAsOf": "2026-12-04T21:01:55.000Z",
+  "generatedAt": "2026-12-05T02:57:49.599Z",
+  "marketDataAsOf": "2026-12-04T21:03:04.000Z",
   "sources": {
     "marketCap": "Nasdaq quote API (api.nasdaq.com/api/quote/{SYMBOL}/summary) — total market cap across share classes",
     "price": "Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart/{SYMBOL}) — last price and daily % change",
@@ -9,13 +9,13 @@
     "fx": "Yahoo Finance chart API ({CCY}=X)"
   },
   "fx": {
-    "MXN": 19.794
+    "MXN": 19.753
   },
   "totals": {
-    "ecosystemUsd": 19317675845791,
-    "publicUsd": 18335885845791,
+    "ecosystemUsd": 19317693687384,
+    "publicUsd": 18335903687384,
     "privateUsd": 981790000000,
-    "publicDailyChangePct": -1.5378387595205267,
+    "publicDailyChangePct": -1.5378061538269594,
     "entityCount": 29,
     "publicEntityCount": 21,
     "privateEntityCount": 8,
@@ -213,7 +213,7 @@
       "previousClose": 27.14,
       "changePct": -1.4,
       "currency": "USD",
-      "marketTime": "2026-12-04T20:59:59.000Z",
+      "marketTime": "2026-12-04T21:03:04.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 2971410959,
       "marketCapSource": "Nasdaq quote API (market cap)",
@@ -389,14 +389,14 @@
       "type": "public",
       "symbol": "CHDRAUIB.MX",
       "note": "Listed in Mexico (BMV). Converted to USD at the live USD/MXN rate. Owner of Smart & Final.",
-      "price": 119.44,
+      "price": 119.56,
       "previousClose": 118.86,
-      "changePct": 0.488,
+      "changePct": 0.589,
       "currency": "MXN",
-      "marketTime": "2026-12-04T20:57:49.000Z",
+      "marketTime": "2026-12-04T20:59:35.000Z",
       "exchange": "Mexico",
-      "marketCapUsd": 5788199737,
-      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 19.794",
+      "marketCapUsd": 5806041330,
+      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 19.753",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 959240000,
       "stale": false
