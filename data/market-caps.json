@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T03:41:17.084Z",
+  "generatedAt": "2026-12-06T03:19:44.721Z",
   "marketDataAsOf": "2026-12-04T21:03:04.000Z",
   "sources": {
     "marketCap": "Nasdaq quote API (api.nasdaq.com/api/quote/{SYMBOL}/summary) — total market cap across share classes",
@@ -357,7 +357,7 @@
       "previousClose": 99.18,
       "changePct": -0.786,
       "currency": "USD",
-      "marketTime": "2026-12-04T21:00:03.000Z",
+      "marketTime": "2026-12-04T21:00:02.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 13475997291,
       "marketCapSource": "Nasdaq quote API (market cap)",
