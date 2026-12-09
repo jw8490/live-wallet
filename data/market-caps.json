@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-08T23:52:08.031Z",
+  "generatedAt": "2026-12-09T06:50:08.309Z",
   "marketDataAsOf": "2026-12-08T21:04:03.000Z",
   "sources": {
     "marketCap": "Nasdaq quote API (api.nasdaq.com/api/quote/{SYMBOL}/summary) — total market cap across share classes",
@@ -9,13 +9,13 @@
     "fx": "Yahoo Finance chart API ({CCY}=X)"
   },
   "fx": {
-    "MXN": 19.8724
+    "MXN": 19.861
   },
   "totals": {
-    "ecosystemUsd": 19411858101511,
-    "publicUsd": 18430068101511,
+    "ecosystemUsd": 19244260518415,
+    "publicUsd": 18262470518415,
     "privateUsd": 981790000000,
-    "publicDailyChangePct": 0.9348669606648041,
+    "publicDailyChangePct": 0.9298912560845363,
     "entityCount": 29,
     "publicEntityCount": 21,
     "privateEntityCount": 8,
@@ -35,10 +35,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 2802873580298,
+      "marketCapUsd": 2779192807408,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 10803968625,
+      "sharesImplied": 10712688615,
       "stale": false
     },
     "AAPL": {
@@ -53,10 +53,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 5144828393460,
+      "marketCapUsd": 5118233047182,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 14531361089,
+      "sharesImplied": 14456243602,
       "stale": false
     },
     "BBY": {
@@ -71,10 +71,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:03.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 21237626793,
+      "marketCapUsd": 21284578068,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 208723605,
+      "sharesImplied": 209185042,
       "stale": false
     },
     "COIN": {
@@ -89,10 +89,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:00.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 26110968283,
+      "marketCapUsd": 25882345072,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 264629252,
+      "sharesImplied": 262312203,
       "stale": false
     },
     "COST": {
@@ -107,10 +107,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 481109965503,
+      "marketCapUsd": 482527979420,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 443068135,
+      "sharesImplied": 444374026,
       "stale": false
     },
     "EBAY": {
@@ -125,10 +125,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 47473460000,
+      "marketCapUsd": 47455900000,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 438959408,
+      "sharesImplied": 438797041,
       "stale": false
     },
     "ETSY": {
@@ -143,10 +143,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:02.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 6948194412,
+      "marketCapUsd": 6899919115,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 86216583,
+      "sharesImplied": 85617559,
       "stale": false
     },
     "META": {
@@ -161,10 +161,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 1688065036244,
+      "marketCapUsd": 1666669296956,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 2555273889,
+      "sharesImplied": 2522886526,
       "stale": false
     },
     "GME": {
@@ -179,10 +179,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:02.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 12819370156,
+      "marketCapUsd": 12172953037,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 504500990,
+      "sharesImplied": 479061513,
       "stale": false
     },
     "GOOGL": {
@@ -197,10 +197,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 3497827410000,
+      "marketCapUsd": 3463096860000,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 12292487823,
+      "sharesImplied": 12170433527,
       "stale": false
     },
     "KSS": {
@@ -233,10 +233,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:03:25.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 11584858368,
+      "marketCapUsd": 11527507584,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 573791895,
+      "sharesImplied": 570951341,
       "stale": false
     },
     "HOOD": {
@@ -251,10 +251,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:01.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 62422055322,
+      "marketCapUsd": 61448714300,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 899712530,
+      "sharesImplied": 885683400,
       "stale": false
     },
     "SBUX": {
@@ -269,10 +269,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:00.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 123735053000,
+      "marketCapUsd": 125023023970,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 1139889940,
+      "sharesImplied": 1151755172,
       "stale": false
     },
     "TGT": {
@@ -287,10 +287,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:01:31.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 78636782123,
+      "marketCapUsd": 78772604765,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 452768207,
+      "sharesImplied": 453550235,
       "stale": false
     },
     "TSLA": {
@@ -305,10 +305,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:00.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 1441056964373,
+      "marketCapUsd": 1417024196062,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 3951348956,
+      "sharesImplied": 3885451593,
       "stale": false
     },
     "UBER": {
@@ -323,10 +323,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:02.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 127383811097,
+      "marketCapUsd": 127075484488,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 2042061736,
+      "sharesImplied": 2037119020,
       "stale": false
     },
     "WMT": {
@@ -341,10 +341,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:00.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 999706824623,
+      "marketCapUsd": 1000973779806,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 7914708452,
+      "sharesImplied": 7924738974,
       "stale": false
     },
     "W": {
@@ -359,10 +359,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:03.000Z",
       "exchange": "NYSE",
-      "marketCapUsd": 12786323994,
+      "marketCapUsd": 12790429192,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 136810657,
+      "sharesImplied": 136854582,
       "stale": false
     },
     "SPCX": {
@@ -377,10 +377,10 @@
       "currency": "USD",
       "marketTime": "2026-12-08T21:00:00.000Z",
       "exchange": "NasdaqGS",
-      "marketCapUsd": 1835141233679,
+      "marketCapUsd": 1796095675515,
       "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
-      "sharesImplied": 13581063709,
+      "sharesImplied": 13292104907,
       "stale": false
     },
     "CHDRAUIB": {
@@ -395,8 +395,8 @@
       "currency": "MXN",
       "marketTime": "2026-12-08T20:59:56.000Z",
       "exchange": "Mexico",
-      "marketCapUsd": 5621519816,
-      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 19.8724",
+      "marketCapUsd": 5624746508,
+      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 19.861",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 959240000,
       "stale": false
