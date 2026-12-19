@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-18T21:31:25.834Z",
+  "generatedAt": "2026-12-19T01:25:00.748Z",
   "marketDataAsOf": "2026-12-18T21:04:38.000Z",
   "sources": {
     "marketCap": "Nasdaq quote API (api.nasdaq.com/api/quote/{SYMBOL}/summary) — total market cap across share classes",
@@ -9,13 +9,13 @@
     "fx": "Yahoo Finance chart API ({CCY}=X)"
   },
   "fx": {
-    "MXN": 20.1479
+    "MXN": 20.108
   },
   "totals": {
-    "ecosystemUsd": 19631872208511,
-    "publicUsd": 18650082208511,
+    "ecosystemUsd": 19631856171274,
+    "publicUsd": 18650066171274,
     "privateUsd": 981790000000,
-    "publicDailyChangePct": 1.966145870047975,
+    "publicDailyChangePct": 1.9659976360523856,
     "entityCount": 29,
     "publicEntityCount": 21,
     "privateEntityCount": 8,
@@ -389,14 +389,14 @@
       "type": "public",
       "symbol": "CHDRAUIB.MX",
       "note": "Listed in Mexico (BMV). Converted to USD at the live USD/MXN rate. Owner of Smart & Final.",
-      "price": 118.07,
+      "price": 117.5,
       "previousClose": 115.1,
-      "changePct": 2.58,
+      "changePct": 2.085,
       "currency": "MXN",
       "marketTime": "2026-12-18T20:59:56.000Z",
       "exchange": "Mexico",
-      "marketCapUsd": 5621303798,
-      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 20.1479",
+      "marketCapUsd": 5605266561,
+      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 20.108",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 959240000,
       "stale": false
