@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T01:08:34.494Z",
+  "generatedAt": "2026-12-21T01:22:25.619Z",
   "marketDataAsOf": "2026-12-18T21:04:38.000Z",
   "sources": {
     "marketCap": "Nasdaq quote API (api.nasdaq.com/api/quote/{SYMBOL}/summary) — total market cap across share classes",
@@ -9,13 +9,13 @@
     "fx": "Yahoo Finance chart API ({CCY}=X)"
   },
   "fx": {
-    "MXN": 20.108
+    "MXN": 20.1121
   },
   "totals": {
-    "ecosystemUsd": 19631883362779,
-    "publicUsd": 18650093362779,
+    "ecosystemUsd": 19631882214561,
+    "publicUsd": 18650092214561,
     "privateUsd": 981790000000,
-    "publicDailyChangePct": 1.9661462349855219,
+    "publicDailyChangePct": 1.966146197418972,
     "entityCount": 29,
     "publicEntityCount": 21,
     "privateEntityCount": 8,
@@ -395,8 +395,8 @@
       "currency": "MXN",
       "marketTime": "2026-12-18T20:59:56.000Z",
       "exchange": "Mexico",
-      "marketCapUsd": 5632458066,
-      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 20.108",
+      "marketCapUsd": 5631309848,
+      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 20.1121",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 959240000,
       "stale": false
