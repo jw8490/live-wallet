@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T01:44:05.172Z",
+  "generatedAt": "2026-12-30T02:48:21.724Z",
   "marketDataAsOf": "2026-12-29T21:02:59.000Z",
   "sources": {
     "marketCap": "Nasdaq quote API (api.nasdaq.com/api/quote/{SYMBOL}/summary) — total market cap across share classes",
@@ -9,13 +9,13 @@
     "fx": "Yahoo Finance chart API ({CCY}=X)"
   },
   "fx": {
-    "MXN": 19.92
+    "MXN": 19.946
   },
   "totals": {
-    "ecosystemUsd": 19883333581244,
-    "publicUsd": 18901543581244,
+    "ecosystemUsd": 19883326751188,
+    "publicUsd": 18901536751188,
     "privateUsd": 981790000000,
-    "publicDailyChangePct": -0.46754523265074566,
+    "publicDailyChangePct": -0.4675455160626285,
     "entityCount": 29,
     "publicEntityCount": 21,
     "privateEntityCount": 8,
@@ -36,7 +36,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 2962691764461,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 10813138306,
       "stale": false
@@ -54,7 +54,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 4990351298800,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 14532182000,
       "stale": false
@@ -72,7 +72,7 @@
       "marketTime": "2026-12-29T21:00:02.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 19848912410,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 208672334,
       "stale": false
@@ -90,7 +90,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 25523193495,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 264763418,
       "stale": false
@@ -108,7 +108,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 468992869002,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 443773236,
       "stale": false
@@ -126,7 +126,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 43399540000,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 439000000,
       "stale": false
@@ -144,7 +144,7 @@
       "marketTime": "2026-12-29T21:00:02.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 6448200273,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 86205886,
       "stale": false
@@ -162,7 +162,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 1845785121554,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 2556241253,
       "stale": false
@@ -180,7 +180,7 @@
       "marketTime": "2026-12-29T21:00:02.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 10658125369,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 504885143,
       "stale": false
@@ -198,7 +198,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 3510551700000,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 12294000000,
       "stale": false
@@ -216,7 +216,7 @@
       "marketTime": "2026-12-29T21:01:48.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 2539989949,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 110965048,
       "stale": false
@@ -234,7 +234,7 @@
       "marketTime": "2026-12-29T21:02:59.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 11384130624,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 573507840,
       "stale": false
@@ -252,7 +252,7 @@
       "marketTime": "2026-12-29T21:00:01.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 64898406333,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 900491277,
       "stale": false
@@ -270,7 +270,7 @@
       "marketTime": "2026-12-29T21:00:00.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 122925582000,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 1140100000,
       "stale": false
@@ -288,7 +288,7 @@
       "marketTime": "2026-12-29T21:02:55.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 73326116832,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 452742139,
       "stale": false
@@ -306,7 +306,7 @@
       "marketTime": "2026-12-29T21:00:00.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 1518807713171,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 3952757946,
       "stale": false
@@ -324,7 +324,7 @@
       "marketTime": "2026-12-29T21:00:02.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 120186120400,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 2041898070,
       "stale": false
@@ -342,7 +342,7 @@
       "marketTime": "2026-12-29T21:00:00.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 986720533990,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 7918469898,
       "stale": false
@@ -360,7 +360,7 @@
       "marketTime": "2026-12-29T21:00:03.000Z",
       "exchange": "NYSE",
       "marketCapUsd": 12990215504,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 136839940,
       "stale": false
@@ -378,7 +378,7 @@
       "marketTime": "2026-12-29T21:00:00.000Z",
       "exchange": "NasdaqGS",
       "marketCapUsd": 2098274343041,
-      "marketCapSource": "Yahoo price x shares implied by last successful Nasdaq read",
+      "marketCapSource": "Nasdaq quote API (market cap)",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 13581063709,
       "stale": false
@@ -395,8 +395,8 @@
       "currency": "MXN",
       "marketTime": "2026-12-29T20:59:50.000Z",
       "exchange": "Mexico",
-      "marketCapUsd": 5239704036,
-      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 19.92",
+      "marketCapUsd": 5232873980,
+      "marketCapSource": "Yahoo price x 959,240,000 shares (https://stockanalysis.com/quote/bmv/CHDRAUI.B/statistics/, 2026-10-16) / USDMXN 19.946",
       "priceSource": "Yahoo Finance chart API",
       "sharesImplied": 959240000,
       "stale": false
@@ -869,86 +869,5 @@
       "featured": false
     }
   ],
-  "failures": [
-    {
-      "id": "AAPL",
-      "warn": "https://api.nasdaq.com/api/quote/AAPL/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "AMZN",
-      "warn": "https://api.nasdaq.com/api/quote/AMZN/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "BBY",
-      "warn": "https://api.nasdaq.com/api/quote/BBY/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "COIN",
-      "warn": "https://api.nasdaq.com/api/quote/COIN/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "COST",
-      "warn": "https://api.nasdaq.com/api/quote/COST/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "EBAY",
-      "warn": "https://api.nasdaq.com/api/quote/EBAY/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "ETSY",
-      "warn": "https://api.nasdaq.com/api/quote/ETSY/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "GME",
-      "warn": "https://api.nasdaq.com/api/quote/GME/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "GOOGL",
-      "warn": "https://api.nasdaq.com/api/quote/GOOGL/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "HOOD",
-      "warn": "https://api.nasdaq.com/api/quote/HOOD/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "KSS",
-      "warn": "https://api.nasdaq.com/api/quote/KSS/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "META",
-      "warn": "https://api.nasdaq.com/api/quote/META/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "PINS",
-      "warn": "https://api.nasdaq.com/api/quote/PINS/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "SBUX",
-      "warn": "https://api.nasdaq.com/api/quote/SBUX/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "SPCX",
-      "warn": "https://api.nasdaq.com/api/quote/SPCX/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "TGT",
-      "warn": "https://api.nasdaq.com/api/quote/TGT/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "TSLA",
-      "warn": "https://api.nasdaq.com/api/quote/TSLA/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "UBER",
-      "warn": "https://api.nasdaq.com/api/quote/UBER/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "W",
-      "warn": "https://api.nasdaq.com/api/quote/W/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    },
-    {
-      "id": "WMT",
-      "warn": "https://api.nasdaq.com/api/quote/WMT/summary?assetclass=stocks -> The operation was aborted due to timeout"
-    }
-  ]
+  "failures": []
 }
